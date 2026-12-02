@@ -66,7 +66,7 @@ def validate_archive(path, *, partial=False):
         if any(n.startswith(("src/", "tests/", "target/", ".git/")) or n.endswith((".rs", "Cargo.toml", "Cargo.lock")) for n in names):
             raise ValueError("release contains producer sources or test tooling")
         meta = json.loads(archive.read("haxelib.json"))
-        if meta["name"] != "hxn-text" or not meta["dependencies"].get("hxn"):
+        if meta["name"] != "hxn-text" or "hxn" not in meta["dependencies"] or not meta.get("hxn", {}).get("version"):
             raise ValueError("invalid Haxelib metadata")
         targets = {n.split("/")[1] for n in names if n.startswith("native/")}
         if not targets or not targets <= TARGETS or (not partial and targets != TARGETS):
