@@ -1,11 +1,12 @@
 {
   "name": "hxn-text",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Fonts, text shaping, glyph rasterization and atlas data for Haxe",
   "url": "https://github.com/hx-n/hxn-text",
   "license": "Apache",
   "tags": ["hxcpp", "hashlink", "native", "cross", "wasm"],
   "contributors": ["darmie"],
-  "releasenote": "Font ownership, HarfRust shaping, glyph masks and revisioned atlas data through the shared Blinc text engine.",
-  "dependencies": { "hxn": "0.3.10" }
+  "releasenote": "Depends on hxn with no version, so haxelib takes a dev link to hxn or the installed hxn, and lists the hxn that generated it, 0.3.18, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.18.",
+  "hxn": { "version": "0.3.18" },
+  "dependencies": { "hxn": "" }
 }

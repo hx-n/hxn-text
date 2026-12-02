@@ -283,8 +283,8 @@ checksum = "c9356095b4b41197bba32173600e1582792cda618f65d12f68e2e77d273413c5"
 
 [[package]]
 name = "hxn"
-version = "0.3.10"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.10#ebffa90d82bd474d9737ca9e26ebc31988cedc6f"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 dependencies = [
  "hxn-abi",
  "hxn-macros",
@@ -292,17 +292,17 @@ dependencies = [
 
 [[package]]
 name = "hxn-abi"
-version = "0.3.10"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.10#ebffa90d82bd474d9737ca9e26ebc31988cedc6f"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 
 [[package]]
 name = "hxn-macros"
-version = "0.3.10"
-source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.10#ebffa90d82bd474d9737ca9e26ebc31988cedc6f"
+version = "0.3.18"
+source = "git+https://github.com/hx-n/hxn.git?tag=v0.3.18#a4e6b8d168e0068bfde42d4d3ea812bf58411256"
 
 [[package]]
 name = "hxn-text"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "blinc_text",
  "hxn",

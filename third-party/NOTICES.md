@@ -43,9 +43,9 @@ When redistributing binaries, retain the applicable notices and license texts.
 | hashbrown 0.15.5 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/hashbrown-0.15.5/LICENSE-APACHE), [LICENSE-MIT](licenses/hashbrown-0.15.5/LICENSE-MIT) |
 | hl_abi 0.1.0 | MIT | [LICENSE-MIT](licenses/hl_abi-0.1.0/LICENSE-MIT), [UPSTREAM-MANIFEST.txt](licenses/hl_abi-0.1.0/UPSTREAM-MANIFEST.txt) |
 | html-escape 0.2.15 | MIT | [LICENSE](licenses/html-escape-0.2.15/LICENSE) |
-| hxn 0.3.10 | Apache-2.0 | [LICENSE](licenses/hxn-0.3.10/LICENSE) |
-| hxn-abi 0.3.10 | Apache-2.0 | [LICENSE](licenses/hxn-abi-0.3.10/LICENSE) |
-| hxn-macros 0.3.10 | Apache-2.0 | [LICENSE](licenses/hxn-macros-0.3.10/LICENSE) |
+| hxn 0.3.18 | Apache-2.0 | [LICENSE](licenses/hxn-0.3.18/LICENSE) |
+| hxn-abi 0.3.18 | Apache-2.0 | [LICENSE](licenses/hxn-abi-0.3.18/LICENSE) |
+| hxn-macros 0.3.18 | Apache-2.0 | [LICENSE](licenses/hxn-macros-0.3.18/LICENSE) |
 | js-sys 0.3.107 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/js-sys-0.3.107/LICENSE-APACHE), [LICENSE-MIT](licenses/js-sys-0.3.107/LICENSE-MIT) |
 | libc 0.2.191 | MIT OR Apache-2.0 | [LICENSE-APACHE](licenses/libc-0.2.191/LICENSE-APACHE), [LICENSE-MIT](licenses/libc-0.2.191/LICENSE-MIT) |
 | libm 0.2.16 | MIT | [LICENSE.txt](licenses/libm-0.2.16/LICENSE.txt) |

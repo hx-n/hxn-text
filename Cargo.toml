@@ -1,6 +1,6 @@
 [package]
 name = "hxn-text"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "Apache-2.0"
 repository = "https://github.com/hx-n/hxn-text"
@@ -14,7 +14,7 @@ resolver = "3"
 name = "hxn_text"
 
 [dependencies]
-hxn = { git = "https://github.com/hx-n/hxn.git", tag = "v0.3.10" }
+hxn = { git = "https://github.com/hx-n/hxn.git", tag = "v0.3.18" }
 blinc_text = { git = "https://github.com/project-blinc/Blinc.git", rev = "c7222bb5c598b62997c744912807b7b1a4fc4943" }
 woff2-patched = "0.4"
 
@@ -22,7 +22,7 @@ woff2-patched = "0.4"
 library = "text"
 haxelib = "hxn-text"
 contributors = ["darmie"]
-releasenote = "Font ownership, HarfRust shaping, glyph masks and revisioned atlas data through the shared Blinc text engine."
+releasenote = "Depends on hxn with no version, so haxelib takes a dev link to hxn or the installed hxn, and lists the hxn that generated it, 0.3.18, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.18."
 haxe = "examples/check"
 init = ["hxn.text.NativeNames.register()"]
 haxe-flags = ["-resource", "tests/fixtures/NotoSans-Regular.ttf@latin", "-resource", "tests/fixtures/arabic.ttf@arabic", "-resource", "tests/fixtures/devanagari.ttf@devanagari"]
