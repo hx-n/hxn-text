@@ -27,8 +27,8 @@ def native_requirements(triple):
     if "ios" in triple or "android" in triple:
         return {"libtext.a", "libtext_cpp.a", "link.xml"}
     if "windows" in triple:
-        return {"text.hdll", "text_cpp.lib", "link.xml"}
-    return {"text.hdll", "libtext_cpp.a", "link.xml"}
+        return {"text.hdll", "text.lib", "text_cpp.lib", "link.xml"}
+    return {"text.hdll", "libtext.a", "libtext_cpp.a", "link.xml"}
 
 
 def shared_files(package, *, headers=True):

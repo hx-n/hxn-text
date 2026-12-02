@@ -65,7 +65,7 @@ def main():
         sdk = Path(run(["haxelib", "libpath", "hxn-text"]))
         if not sdk.resolve().is_relative_to(repository.resolve()):
             raise ValueError("Haxelib resolved a source override instead of the installed ZIP")
-    run(["haxelib", "install", "hxn", meta["dependencies"]["hxn"], "--always", "--quiet"])
+    run(["haxelib", "install", "hxn", meta["hxn"]["version"], "--always", "--quiet"])
     run(["haxelib", "dev", "hxcpp", hxcpp])
     # The published file SDK currently provides the threaded Ash wasm target.
     # Text-only applications also exercise Ash's threadless target without that dependency.

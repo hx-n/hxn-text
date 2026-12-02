@@ -40,7 +40,7 @@ def main():
         validate_archive(archive)
         with zipfile.ZipFile(archive) as sdk:
             meta = json.loads(sdk.read("haxelib.json"))
-            if meta != json.loads(tagged("haxelib.json")) or meta["dependencies"]["hxn"] != core:
+            if meta != json.loads(tagged("haxelib.json")) or meta["dependencies"].get("hxn") != "" or meta.get("hxn", {}).get("version") != core:
                 raise ValueError("archive metadata differs from the tag")
             names = output(["git", "ls-tree", "-r", "--name-only", args.tag, "binding", "include", "sources", "text.hxn.json", "extraParams.hxml"]).decode().splitlines()
             for name in names:
