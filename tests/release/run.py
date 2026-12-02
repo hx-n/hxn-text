@@ -76,7 +76,7 @@ def main():
             run(["haxelib", "dev", "hxn-file", args.file_package.resolve()])
             run(["haxelib", "install", "format", "3.8.0", "--always", "--quiet"])
         else:
-            run(["haxelib", "install", "hxn-assets", "0.1.0", "--always", "--quiet"])
+            run(["haxelib", "install", "hxn-assets", "0.3.3", "--always", "--quiet"])
 
     environment.update(RUSTUP_TOOLCHAIN="hxn-consumer-must-not-build-rust", CARGO="hxn-consumer-no-cargo", RUSTC="hxn-consumer-no-rustc")
     guards = work / "no-rust"; guards.mkdir(exist_ok=True)
