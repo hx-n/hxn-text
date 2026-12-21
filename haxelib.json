@@ -1,12 +1,12 @@
 {
   "name": "hxn-text",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Fonts, text shaping, glyph rasterization and atlas data for Haxe",
   "url": "https://github.com/hx-n/hxn-text",
   "license": "Apache",
   "tags": ["hxcpp", "hashlink", "native", "cross", "wasm"],
   "contributors": ["darmie"],
-  "releasenote": "Depends on hxn with no version, so haxelib takes a dev link to hxn or the installed hxn, and lists the hxn that generated it, 0.3.18, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.18.",
+  "releasenote": "Adds the x86_64 Android library, which the Android emulator runs. Lists the hxn that generated it, 0.3.18, which hxn.Bind.lib compares with the hxn in use. Needs hxn 0.3.18.",
   "hxn": { "version": "0.3.18" },
   "dependencies": { "hxn": "" }
 }
