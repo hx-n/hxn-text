@@ -2,11 +2,11 @@
   "inputs": [
     {
       "path": "Cargo.lock",
-      "sha256": "a8daa6a87c194176de0de9ff728bd87a6c9b9b1198c3b0578881d6b84d136b22"
+      "sha256": "c0e57bab6e6e0d3677a09f3312c755f55cdea0ed148409a3139de0c329474fdf"
     },
     {
       "path": "Cargo.toml",
-      "sha256": "29fcf45f6fe5fb0d7138a0289b51c181c864a1588d863df67d4476d49f9586db"
+      "sha256": "c9b6eb8e32b168558918ab4ddd18acea7ab66a29631c656d5d3327bc74cdfce0"
     }
   ],
   "packages": [
@@ -337,17 +337,6 @@
       "files": [
         "licenses/hashbrown-0.15.5/LICENSE-APACHE",
         "licenses/hashbrown-0.15.5/LICENSE-MIT"
-      ]
-    },
-    {
-      "name": "hl_abi",
-      "version": "0.1.0",
-      "license": "MIT",
-      "repository": null,
-      "source": "git+https://github.com/rayzor-blade/hl_abi#f38e06df4c7f7d7e79348df345c71ea70770a82d",
-      "files": [
-        "licenses/hl_abi-0.1.0/LICENSE-MIT",
-        "licenses/hl_abi-0.1.0/UPSTREAM-MANIFEST.txt"
       ]
     },
     {
